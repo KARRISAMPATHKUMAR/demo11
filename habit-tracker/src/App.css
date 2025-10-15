@@ -1,0 +1,53 @@
+/* Global styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light Theme */
+.light-theme {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Dark Theme */
+.dark-theme {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* App container styling */
+.app-container {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Content box */
+.content-container {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Button styling */
+.theme-button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Dark mode button contrast fix */
+.dark-theme .theme-button {
+  background-color: #ffffff;
+  color: #000;
+}
+
+.light-theme .theme-button {
+  background-color: #000;
+  color: #fff;
+}
